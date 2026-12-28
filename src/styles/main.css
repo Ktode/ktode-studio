@@ -1,5 +1,5 @@
 /* ==========================================================================
-   KATODE STUDIO — Retro-Industrial CRT Design System
+   KTODE STUDIO — Retro-Industrial CRT Design System
    3 Signal Modes from Brand Sheet:
      [orange]   Obsidian CRT + Signal Orange (#FF5719) + Warm Phosphor Cream
      [phosphor] Deep Emerald CRT + Phosphor Green (#1EE868)
@@ -181,7 +181,7 @@ body::before {
   }
 }
 
-/* Katode exact K monogram rendered via alpha mask */
+/* Ktode exact K monogram rendered via alpha mask */
 .k-mark {
   display: inline-block;
   aspect-ratio: 240 / 216;
@@ -438,7 +438,7 @@ body::before {
   align-items: center;
 }
 
-/* [ K ] KATODE • STUDIO nameplate from brand sheet */
+/* [ K ] KTODE • STUDIO nameplate from brand sheet */
 .nameplate {
   display: inline-flex;
   align-items: center;
@@ -715,7 +715,7 @@ body::before {
   z-index: 2;
 }
 
-/* Channel 00: Iconic KATODE CRT Boot Screen (straight from user's brand sheet!) */
+/* Channel 00: Iconic KTODE CRT Boot Screen (straight from user's brand sheet!) */
 .crt-boot {
   position: absolute;
   inset: 0;
@@ -1531,7 +1531,7 @@ body::before {
 }
 
 /* ==========================================================================
-   OFICINA KATODE — STUDIO LAB, BRAND ARTIFACTS & CASSETTE DECK
+   OFICINA KTODE — STUDIO LAB, BRAND ARTIFACTS & CASSETTE DECK
    ========================================================================== */
 
 .lab-grid {
@@ -1585,7 +1585,7 @@ body::before {
   color: var(--ink-dim);
 }
 
-/* Interactive Katode Cassette Deck & Brand Bench */
+/* Interactive Ktode Cassette Deck & Brand Bench */
 .bench-stack {
   display: flex;
   flex-direction: column;
@@ -1781,7 +1781,7 @@ body::before {
   text-transform: uppercase;
 }
 
-/* Crisp Vector Recreation of KATODE DIRECTIVE // TOURNAMENT Hazard Plate */
+/* Crisp Vector Recreation of KTODE DIRECTIVE // TOURNAMENT Hazard Plate */
 .hazard-plate {
   width: 100%;
   max-width: 244px;

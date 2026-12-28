@@ -1,6 +1,6 @@
 import { CASSETTE_TRACKS, type CassetteTrack } from '../data/studio';
 
-class KatodeAudioEngine {
+class KtodeAudioEngine {
   private ctx: AudioContext | null = null;
   private analyser: AnalyserNode | null = null;
   private masterGain: GainNode | null = null;
@@ -183,4 +183,4 @@ class KatodeAudioEngine {
   }
 }
 
-export const audioEngine = new KatodeAudioEngine();
+export const audioEngine = new KtodeAudioEngine();

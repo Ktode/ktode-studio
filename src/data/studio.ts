@@ -47,7 +47,7 @@ export const STUDIO_CONTACT = {
   coords: '15°47′S 47°52′W',
   version: 'VER 2.0.26',
   links: [
-    { label: 'GitHub', handle: '@flaviojmendes', href: 'https://github.com/flaviojmendes' },
+    { label: 'GitHub', handle: '@Ktode', href: 'https://github.com/Ktode' },
     { label: 'LinkedIn', handle: '/in/flaviojmendes', href: 'https://linkedin.com/in/flaviojmendes' },
     { label: 'X / Twitter', handle: '@flaviojmendes', href: 'https://x.com/flaviojmendes' },
     { label: 'YouTube', handle: '@flaviojmendes', href: 'https://youtube.com/@flaviojmendes' },
@@ -57,7 +57,7 @@ export const STUDIO_CONTACT = {
 export const ENTRE_QUADRAS = {
   id: 'entrequadras',
   channel: 'CH-01',
-  code: 'KAT-001',
+  code: 'KTD-001',
   name: 'ENTRE QUADRAS',
   tagline: 'Brasília inteira em mundo aberto — do Bloco A da AOS 2 ao helicóptero da Federal.',
   genre: 'MUNDO ABERTO 3D · CORRIDA & HISTÓRIA',
@@ -160,7 +160,7 @@ export const ENTRE_QUADRAS = {
 export const PIXEL_GAIA = {
   id: 'pixelgaia',
   channel: 'CH-02',
-  code: 'KAT-002',
+  code: 'KTD-002',
   name: 'PIXELGAIA',
   tagline: 'Você tem 30 segundos. Eles têm 4 bilhões de anos. Um simulador planetário vivo em 16-bit.',
   genre: 'GOD GAME · SIMULADOR PLANETÁRIO 16-BIT',
@@ -298,7 +298,7 @@ export const STUDIO_PILLARS: StudioPillar[] = [
     code: 'SYS // INDIE-CRAFT',
     title: 'Engenharia artesanal feita no Brasil',
     description:
-      'Nascido em Brasília, o Katode Studio une código sob medida, shaders escritos à mão e cultura local com ambição universal. Menos ruído, mais voltagem criativa.',
+      'Nascido em Brasília, o Ktode Studio une código sob medida, shaders escritos à mão e cultura local com ambição universal. Menos ruído, mais voltagem criativa.',
   },
 ];
 

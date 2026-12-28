@@ -55,10 +55,10 @@ function renderApp(): string {
     <!-- HEADER / TELEMETRY NAV -->
     <header class="site-header">
       <div class="wrap nav-inner">
-        <a href="#topo" class="brand-lockup" aria-label="Katode Studio — Início">
+        <a href="#topo" class="brand-lockup" aria-label="Ktode Studio — Início">
           <span class="k-mark" aria-hidden="true"></span>
           <span class="brand-words">
-            <span class="brand-name">KATODE</span>
+            <span class="brand-name">KTODE</span>
             <span class="brand-sub">STUDIO</span>
           </span>
         </a>
@@ -104,7 +104,7 @@ function renderApp(): string {
         <div class="wrap hero-grid">
           <div class="hero-copy">
             <div class="nameplate">
-              <span>[ K ] KATODE • STUDIO</span>
+              <span>[ K ] KTODE • STUDIO</span>
               <span class="nameplate-live">
                 <span class="live-pulse" aria-hidden="true"></span>
                 SINAL ATIVO
@@ -153,13 +153,13 @@ function renderApp(): string {
           <div class="crt-chassis">
             <img
               src="/assets/brand/tape-voltage.png"
-              alt="Fita adesiva Katode Studio 100M Voltage"
+              alt="Fita adesiva Ktode Studio 100M Voltage"
               class="crt-tape-accent"
             />
             <div class="crt-top-strip">
               <span class="crt-model">
                 <span class="k-mark" aria-hidden="true"></span>
-                KATODE TRINITRON // MK-IV
+                KTODE TRINITRON // MK-IV
               </span>
               <span id="heroCrtReadout">CH-00 · SINAL CATÓDICO</span>
             </div>
@@ -176,7 +176,7 @@ function renderApp(): string {
             <div class="crt-controls-bar" role="tablist" aria-label="Canais do monitor CRT">
               <button type="button" class="crt-ch-btn is-active" data-hero-ch="ch0" role="tab" aria-selected="true">
                 <span class="crt-ch-num">CH-00</span>
-                <span class="crt-ch-name">KATODE BOOT</span>
+                <span class="crt-ch-name">KTODE BOOT</span>
               </button>
               <button type="button" class="crt-ch-btn" data-hero-ch="ch1" role="tab" aria-selected="false">
                 <span class="crt-ch-num">CH-01</span>
@@ -461,12 +461,12 @@ function renderApp(): string {
         </div>
       </section>
 
-      <!-- SECTION 02 — OFICINA KATODE (DNA & INTERACTIVE HARDWARE BENCH) -->
+      <!-- SECTION 02 — OFICINA KTODE (DNA & INTERACTIVE HARDWARE BENCH) -->
       <section class="section" id="oficina">
         <div class="wrap">
           <div class="section-header" data-reveal>
             <div>
-              <div class="section-eyebrow">02 // OFICINA KATODE — ENGENHARIA & IDENTIDADE</div>
+              <div class="section-eyebrow">02 // OFICINA KTODE — ENGENHARIA & IDENTIDADE</div>
               <h2 class="section-title">Código artesanal.<br />Alma de tubo.</h2>
             </div>
             <p class="section-aside">
@@ -491,10 +491,10 @@ function renderApp(): string {
             </div>
 
             <div class="bench-stack" data-reveal>
-              <!-- Interactive Katode Cassette Deck -->
+              <!-- Interactive Ktode Cassette Deck -->
               <div class="cassette-deck" id="cassetteDeck">
                 <div class="deck-header">
-                  <span>KATODE DECK // WEB AUDIO SYNTH</span>
+                  <span>KTODE DECK // WEB AUDIO SYNTH</span>
                   <span class="deck-led">
                     <span class="deck-led-dot" aria-hidden="true"></span>
                     <span id="deckStatus">STANDBY</span>
@@ -503,7 +503,7 @@ function renderApp(): string {
 
                 <div class="deck-bay">
                   <div class="cassette-shell">
-                    <img src="/assets/brand/cassette.png" alt="Fita cassete Katode K" />
+                    <img src="/assets/brand/cassette.png" alt="Fita cassete Ktode K" />
                   </div>
                   <div class="deck-info">
                     <div class="deck-track-code" id="trackCode">${CASSETTE_TRACKS[0].code}</div>
@@ -524,7 +524,7 @@ function renderApp(): string {
                 <div class="artifact-card chrome-k-stage" id="chromeCard">
                   <img
                     src="/assets/brand/k-chrome.png"
-                    alt="Emblema metálico Katode K"
+                    alt="Emblema metálico Ktode K"
                     class="chrome-k-img"
                     id="chromeK"
                   />
@@ -532,10 +532,10 @@ function renderApp(): string {
                 </div>
 
                 <div class="artifact-card">
-                  <div class="hazard-plate" aria-label="Katode Directive Tournament">
+                  <div class="hazard-plate" aria-label="Ktode Directive Tournament">
                     <div class="hazard-stripes" aria-hidden="true"></div>
                     <div class="hazard-core">
-                      <div class="hazard-title">KATODE</div>
+                      <div class="hazard-title">KTODE</div>
                       <div class="hazard-sub">DIRECTIVE // TOURNAMENT</div>
                     </div>
                     <div class="hazard-stripes" aria-hidden="true"></div>
@@ -563,7 +563,7 @@ function renderApp(): string {
 
           <div class="contact-grid" data-reveal>
             <div>
-              <div class="contact-plate">[ K ] KATODE • STUDIO</div>
+              <div class="contact-plate">[ K ] KTODE • STUDIO</div>
               <p class="contact-copy">
                 Operando direto de <strong>${STUDIO_CONTACT.location}</strong> (${STUDIO_CONTACT.coords}).
                 Cada jogo do catálogo é construído, testado e atualizado de forma independente — sua mensagem chega direto a quem programa.
@@ -621,7 +621,7 @@ function renderApp(): string {
           </div>
 
           <footer class="site-footer">
-            <div>MADE BY KATODE STUDIO · ${STUDIO_CONTACT.location} · © 2026</div>
+            <div>MADE BY KTODE STUDIO · ${STUDIO_CONTACT.location} · © 2026</div>
             <div>ENTRE QUADRAS · PIXELGAIA · ${STUDIO_CONTACT.version}</div>
           </footer>
         </div>
@@ -633,7 +633,7 @@ function renderApp(): string {
       <div class="crt-modal-bar">
         <div class="crt-modal-title" id="crtModalTitle">
           <span class="k-mark" aria-hidden="true"></span>
-          <span id="crtModalLabel">KATODE CRT</span>
+          <span id="crtModalLabel">KTODE CRT</span>
         </div>
         <div class="crt-modal-actions">
           <button type="button" class="modal-btn" id="modalScanBtn">SCANLINES: OFF</button>
@@ -645,7 +645,7 @@ function renderApp(): string {
       </div>
       <div class="crt-modal-stage">
         <div class="crt-modal-bezel">
-          <iframe class="crt-modal-iframe" id="crtModalIframe" title="Jogo Katode Studio" allow="fullscreen; autoplay; gamepad"></iframe>
+          <iframe class="crt-modal-iframe" id="crtModalIframe" title="Jogo Ktode Studio" allow="fullscreen; autoplay; gamepad"></iframe>
           <div class="crt-modal-scan" aria-hidden="true"></div>
         </div>
       </div>
@@ -666,7 +666,7 @@ function init(): void {
 
   // 2. 3-Position Signal Theme Switcher (ORANGE / PHOSPHOR / PRINT)
   const themes: ThemeMode[] = ['orange', 'phosphor', 'print'];
-  let currentTheme: ThemeMode = (localStorage.getItem('katode-theme') as ThemeMode) || 'orange';
+  let currentTheme: ThemeMode = (localStorage.getItem('ktode-theme') as ThemeMode) || 'orange';
   if (!themes.includes(currentTheme)) currentTheme = 'orange';
 
   const degaussEl = document.getElementById('degaussFlash');
@@ -674,7 +674,7 @@ function init(): void {
     currentTheme = mode;
     document.documentElement.setAttribute('data-theme', mode);
     try {
-      localStorage.setItem('katode-theme', mode);
+      localStorage.setItem('ktode-theme', mode);
     } catch {
       // ignore storage errors
     }
@@ -729,14 +729,14 @@ function init(): void {
     if (!heroScreen) return;
     if (ch === 'ch0') {
       if (heroReadout) heroReadout.textContent = 'CH-00 · SINAL CATÓDICO';
-      if (heroOsdBadge) heroOsdBadge.textContent = 'AV-0 // KATODE OS';
+      if (heroOsdBadge) heroOsdBadge.textContent = 'AV-0 // KTODE OS';
       if (heroOsdCta) heroOsdCta.hidden = true;
       heroScreen.innerHTML = `
         <div class="crt-boot">
           <div class="crt-boot-lockup">
             <span class="k-mark" aria-hidden="true"></span>
             <div class="crt-boot-text">
-              <div class="crt-boot-title">KATODE</div>
+              <div class="crt-boot-title">KTODE</div>
               <div class="crt-boot-sub">STUDIO</div>
             </div>
           </div>
@@ -930,7 +930,7 @@ function init(): void {
     });
   });
 
-  // 9. Katode Cassette Deck & Live Oscilloscope
+  // 9. Ktode Cassette Deck & Live Oscilloscope
   const deckEl = document.getElementById('cassetteDeck');
   const deckStatus = document.getElementById('deckStatus');
   const trackCode = document.getElementById('trackCode');
@@ -1101,8 +1101,8 @@ function init(): void {
     const name = String(fd.get('name') || '').trim();
     const topic = String(fd.get('topic') || '').trim();
     const body = String(fd.get('body') || '').trim();
-    const subject = `[Katode Studio] ${topic}`;
-    const fullBody = `Olá Katode Studio,\n\n${body}\n\n— ${name}`;
+    const subject = `[Ktode Studio] ${topic}`;
+    const fullBody = `Olá Ktode Studio,\n\n${body}\n\n— ${name}`;
     window.location.href = `mailto:${STUDIO_CONTACT.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(fullBody)}`;
     if (formStatus) {
       formStatus.textContent = 'Cliente de e-mail acionado ✓';
